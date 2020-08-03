@@ -1,5 +1,3 @@
-# Docker
-
 We have reviewed a few programming practices
 * Keeping a record of changes to our code via source control
 * Ignoring artifacts from history that can be reproduced from the source code
