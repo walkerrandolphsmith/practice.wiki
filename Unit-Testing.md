@@ -1,6 +1,3 @@
-
-# Unit Testing
-
 Unit testings is a way to evaluate if source code functions properly by making assertions about its behaviour under various conditions
 
 ## Setup
