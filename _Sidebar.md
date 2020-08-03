@@ -1,6 +1,5 @@
 ## Project Tutorial
-
-You are on the **[[wiki|Home]]** of our **repo**
+This project demonstrates various programming concepts in isolation.
 
 ## Table of Contents
 * [Code](https://github.com/walkerrandolphsmith/practice)
